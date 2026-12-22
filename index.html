@@ -8846,8 +8846,6 @@
 
     // ONE-WAY BOOKING
     function sendWhatsApp() {
-      const name = document.getElementById('custName').value.trim();
-      const phone = document.getElementById('custPhone').value.trim();
       const pickup = document.getElementById('pickup').value.trim();
       const drop = document.getElementById('drop').value.trim();
       const travelDate = document.getElementById('travelDate').value.trim();
@@ -8856,8 +8854,6 @@
       const message =
           `*🚖 Nirmal Cab Booking Request 🚖*\n` +
           `------------------------------\n` +
-          `*Name:* ${name}\n` +
-          `*Phone:* ${phone}\n` +
           `*Pickup City:* ${pickup}\n` +
           `*Drop City:* ${drop}\n` +
           `*Travel Date:* ${travelDate}\n` +
