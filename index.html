@@ -8926,28 +8926,35 @@
       stopDiv.appendChild(removeBtn);
       container.appendChild(stopDiv);
     }
+function sendRoundTripWhatsApp() {
+      const pickup = (document.getElementById("rtPickup")?.value || "").trim();
+      const drop = (document.getElementById("rtDrop")?.value || "").trim();
+      const pickupDate = document.getElementById("rtPickupDate")?.value || "-";
+      const pickupTime = document.getElementById("rtPickupTime")?.value || "-";
+      const dropDate = document.getElementById("rtDropDate")?.value || "-";
+      const dropTime = document.getElementById("rtDropTime")?.value || "-";
 
-    function sendRoundTripWhatsApp() {
       let stopsText = "";
       document.querySelectorAll(".stop-input").forEach((stop, index) => {
         if (stop.value.trim() !== "") {
-          stopsText += `Stop ${index + 1}: ${stop.value}\n`;
+          stopsText += `Stop ${index + 1}: ${stop.value.trim()}\n`;
         }
       });
-      
-const message =
-      `Round Trip Booking\n` +
-      `Pickup: ${pickup || "-"}\n` +
-      `Drop: ${drop || "-"}\n` +
-      `${stopsText}` +
-      `Pickup Date: ${pickupDate}\n` +
-      `Pickup Time: ${pickupTime}\n` +
-      `Drop Date: ${dropDate}\n` +
-      `Drop Time: ${dropTime}`;
 
-    window.open("https://wa.me/919726662197?text=" + encodeURIComponent(message), "_blank");
-  }
+      const message =
+        `Round Trip Booking\n` +
+        `Pickup: ${pickup || "-"}\n` +
+        `Drop: ${drop || "-"}\n` +
+        `${stopsText}` +
+        `Pickup Date: ${pickupDate}\n` +
+        `Pickup Time: ${pickupTime}\n` +
+        `Drop Date: ${dropDate}\n` +
+        `Drop Time: ${dropTime}`;
 
+      const url = "https://wa.me/919726662197?text=" + encodeURIComponent(message);
+      const win = window.open(url, "_blank");
+      if (!win) window.location.href = url;
+    }
     // AIRPORT TRIP TYPE TOGGLE
     function changeAirportType(type) {
       const label1 = document.getElementById("airportLabel1");
