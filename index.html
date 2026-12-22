@@ -8934,19 +8934,19 @@
           stopsText += `Stop ${index + 1}: ${stop.value}\n`;
         }
       });
+      
+const message =
+      `Round Trip Booking\n` +
+      `Pickup: ${pickup || "-"}\n` +
+      `Drop: ${drop || "-"}\n` +
+      `${stopsText}` +
+      `Pickup Date: ${pickupDate}\n` +
+      `Pickup Time: ${pickupTime}\n` +
+      `Drop Date: ${dropDate}\n` +
+      `Drop Time: ${dropTime}`;
 
-      const message =
-`🚖 Round Trip Booking
-
-Pickup: ${document.getElementById("rtPickup").value}
-Drop: ${document.getElementById("rtDrop").value}
-${stopsText}Pickup Date: ${document.getElementById("rtPickupDate").value}
-Pickup Time: ${document.getElementById("rtPickupTime").value}
-Drop Date: ${document.getElementById("rtDropDate").value}
-Drop Time: ${document.getElementById("rtDropTime").value}`;
-
-      window.open("https://wa.me/919726662197?text=" + encodeURIComponent(message), "_blank");
-    }
+    window.open("https://wa.me/919726662197?text=" + encodeURIComponent(message), "_blank");
+  }
 
     // AIRPORT TRIP TYPE TOGGLE
     function changeAirportType(type) {
