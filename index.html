@@ -686,17 +686,7 @@
     <button onclick="sendWhatsAppMessage()">Send via WhatsApp</button>
     <button onclick="closeForm()" style="margin-top:8px; background:#888; color:#fff;">Cancel</button>
   </div>
-  <!-- ===== HOME PAGE INSTANT SEARCH BOX (WITH AUTO HIDE/SHOW) ===== -->
-<div id="homeSearchWrapper" style="max-width: 600px; margin: 15px auto; padding: 0 15px; position: relative; text-align: left; display: block;">
-  <div style="background: #181818; padding: 14px; border-radius: 10px; border: 2px solid #00e676; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
-    <label style="color: #00e676; font-weight: bold; font-size: 14px; display: none; margin-bottom: 6px;">🔍 Instant Route & Price Check:</label>
-    <input type="text" id="homeRouteSearch" onkeyup="filterHomeRoutes()" placeholder="Type route (e.g. Surat to Mumbai, Pune)..." style="width: 100%; padding: 12px 15px; font-size: 15px; border-radius: 6px; border: 1px solid #444; background: #222; color: #fff; outline: none; box-sizing: border-box;">
-    
-    <!-- Yeh box search results dropdown dikhayega -->
-    <div id="homeSearchResults" style="display: none; max-height: 220px; overflow-y: auto; margin-top: 8px; background: #222; border-radius: 6px; border: 1px solid #444; z-index: 999; position: absolute; left: 15px; right: 15px;"></div>
-  </div>
-</div>
-<!-- ============================================================== -->
+ 
   <!-- ===== 1. MAIN HOME PAGE CONTAINER ===== -->
   <div id="homeMainView">
 
@@ -979,6 +969,17 @@
       <p>Nirmal Cab provides one side taxi from one city to another. We provide Instant Confirmation on below mentioned routes. Why pay for return fare if you are traveling one side only?</p>
       <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600&q=80" alt="Taxi Routes Banner">
     </div>
+     <!-- ===== HOME PAGE INSTANT SEARCH BOX (WITH AUTO HIDE/SHOW) ===== -->
+<div id="homeSearchWrapper" style="max-width: 600px; margin: 15px auto; padding: 0 15px; position: relative; text-align: left; display: block;">
+  <div style="background: #181818; padding: 14px; border-radius: 10px; border: 2px solid #00e676; box-shadow: 0 4px 15px rgba(0,0,0,0.4);">
+    <label style="color: #00e676; font-weight: bold; font-size: 14px; display: none; margin-bottom: 6px;">🔍 Instant Route & Price Check:</label>
+    <input type="text" id="homeRouteSearch" onkeyup="filterHomeRoutes()" placeholder="Type route (e.g. Surat to Mumbai, Pune)..." style="width: 100%; padding: 12px 15px; font-size: 15px; border-radius: 6px; border: 1px solid #444; background: #222; color: #fff; outline: none; box-sizing: border-box;">
+    
+    <!-- Yeh box search results dropdown dikhayega -->
+    <div id="homeSearchResults" style="display: none; max-height: 220px; overflow-y: auto; margin-top: 8px; background: #222; border-radius: 6px; border: 1px solid #444; z-index: 999; position: absolute; left: 15px; right: 15px;"></div>
+  </div>
+</div>
+<!-- ============================================================== -->
     <!-- ===== LIVE SEARCH BOX ===== -->
 <div style="margin: 20px 0; text-align: center;">
   <input type="text" id="routeLiveSearch" onkeyup="filterRoutesList()" placeholder="🔍 Search route (e.g. Surat to Mumbai, Ahmedabad to Jodhpur)..." style="width: 100%; max-width: 100%; padding: 14px 18px; font-size: 16px; border-radius: 8px; border: 2px solid #00e676; background: #181818; color: #ffffff; outline: none; box-sizing: border-box;">
