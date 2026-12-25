@@ -8998,34 +8998,34 @@ Pickup Time: ${time}`;
     const WA_PHONE_NUM = "919726662197";
 
     function showHomePageView() {
-      document.getElementById("homeMainView").style.display = "block";
-      document.getElementById("routesPageView").style.display = "none";
-      document.getElementById("servicesPageView").style.display = "none";
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+  document.getElementById("homeMainView").style.display = "block";
+  document.getElementById("routesPageView").style.display = "none";
+  document.getElementById("servicesPageView").style.display = "none";
+  hideHomeSearch();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  const navMenu = document.getElementById("navMenu");
+  if (navMenu) navMenu.classList.remove("active");
+}
 
-      const navMenu = document.getElementById("navMenu");
-      if (navMenu) navMenu.classList.remove("active");
-    }
+function showRoutesPageView() {
+  document.getElementById("homeMainView").style.display = "none";
+  document.getElementById("routesPageView").style.display = "block";
+  document.getElementById("servicesPageView").style.display = "none";
+  showHomeSearch();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  const navMenu = document.getElementById("navMenu");
+  if (navMenu) navMenu.classList.remove("active");
+}
 
-    function showRoutesPageView() {
-      document.getElementById("homeMainView").style.display = "none";
-      document.getElementById("routesPageView").style.display = "block";
-      document.getElementById("servicesPageView").style.display = "none";
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      const navMenu = document.getElementById("navMenu");
-      if (navMenu) navMenu.classList.remove("active");
-    }
-
-    function showServicesPageView() {
-      document.getElementById("homeMainView").style.display = "none";
-      document.getElementById("routesPageView").style.display = "none";
-      document.getElementById("servicesPageView").style.display = "block";
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      const navMenu = document.getElementById("navMenu");
-      if (navMenu) navMenu.classList.remove("active");
-    }
+function showServicesPageView() {
+  document.getElementById("homeMainView").style.display = "none";
+  document.getElementById("routesPageView").style.display = "none";
+  document.getElementById("servicesPageView").style.display = "block";
+  hideHomeSearch();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  const navMenu = document.getElementById("navMenu");
+  if (navMenu) navMenu.classList.remove("active");
+}
      // ROUTE POPUP MODAL
     function openExactRoute(title, km, hFare, sFare, suvFare) {
       document.getElementById("epModalTitle").innerText = `${title} Taxi for One Way Trip`;
